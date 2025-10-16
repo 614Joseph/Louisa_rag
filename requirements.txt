@@ -1,0 +1,31 @@
+# Core LangChain dependencies
+langchain
+langchain-community
+langchain-huggingface
+langchain_ollama
+langchain_openai
+
+# Vector store and embeddings
+ChromaDB>=0.5,<0.6
+sentence-transformers
+
+# LLM providers
+openai
+ollama
+
+# Document processing
+pymupdf
+pypdf
+rapidocr-onnxruntime
+
+# Web interface
+chainlit
+
+# Utilities
+python-dotenv
+
+# Version compatibility fixes
+numpy<2.0
+tokenizers==0.20.3
+transformers<4.50
+opencv-python<4.12
